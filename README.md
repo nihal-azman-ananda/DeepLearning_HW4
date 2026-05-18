@@ -75,6 +75,3 @@ Install dependencies in your environment before running the notebooks.
 - For fair comparison, keep preprocessing, batch sizing, and evaluation cadence consistent across models.
 - Prefer running all notebooks on the same hardware/software setup when producing final plots.
 
-## License / Academic Use
-
-This repository appears to be coursework-oriented (`HW4`). If you plan to reuse code, add an explicit license and follow your institution’s academic integrity policy.
