@@ -1,5 +1,3 @@
-# DeepLearning_HW4
-
 Comparative implementation of multiple GAN variants on **CIFAR-10** with consistent FID-based evaluation and training diagnostics.
 
 ## Project Overview
